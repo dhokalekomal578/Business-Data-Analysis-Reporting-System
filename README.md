@@ -107,6 +107,21 @@ The project generates the following visual reports:
 - Revenue by Product
 - Monthly Revenue Trend
 - Revenue by Customer Type
+### Regional Revenue Analysis
+
+![Regional Revenue Analysis](Business_Analytics_Project_Outputs/Regional_Revenue.png)
+
+### Product Revenue Analysis
+
+![Product Revenue Analysis](Business_Analytics_Project_Outputs/Product_Revenue.png)
+
+### Monthly Revenue Trend
+
+![Monthly Revenue Trend](Business_Analytics_Project_Outputs/Monthly_Revenue_Trend.png)
+
+### Customer Segment Analysis
+
+![Customer Segment Analysis](Business_Analytics_Project_Outputs/Customer_Revenue.png)
 
 ## Automated Reporting
 
